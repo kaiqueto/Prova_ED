@@ -1,5 +1,5 @@
 from django.shortcuts import render
-
+from portal.forms import ProfessorForm
 # GET, POST, PUT, DELETE
 # REQUEST <-> RESPONSE
 # RENDER -> RENDERIZAR
@@ -12,5 +12,6 @@ def index(request):  # É a request feita pelo usuário
     )
 
 def cadastro(request):
-    return render(request, 'portal/cadastro')
+    form = ProfessorForm()
+    return render(request, 'portal/cadastro.html', {'form': form})
 #Conferir depois

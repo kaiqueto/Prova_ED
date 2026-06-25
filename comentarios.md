@@ -14,3 +14,26 @@
 <!-- Correção: Alteração de interfild para Charfield para receber valores diferentes. -->
 8. # ERRO 8: a view 'cadastro' não existe em views.py. Precisa ser criada ou esta linha deve ser removida - Templates/URLS.PY
 <!-- Correção: View cadastro não existia, para resolver foi criada a página de cadastro "def cadastro(request): return render(request, 'portal/cadastro')" -->
+
+# Ativar ambiente virtual
+# source .venv/bin/activate           # macOS/Linux
+# .venv\Scripts\activate              # Windows
+
+# Subir o servidor de desenvolvimento
+# python manage.py runserver          # acesse http://127.0.0.1:8000/
+
+# Criar superusuário (primeiro acesso)
+# python manage.py createsuperuser
+
+# Após alterar models.py
+# python manage.py makemigrations     # gera o arquivo de migration
+# python manage.py migrate            # aplica no banco
+
+# Abrir shell Python com contexto Django (útil para testar queries)
+# python manage.py shell
+
+# Exemplo de uso no shell:
+# from intranet.models import Medico
+# Medico.objects.all()              → lista todos os médicos
+# Medico.objects.filter(ativo=True) → filtra apenas ativos
+# Medico.objects.get(pk=1)          → busca pelo ID

@@ -1,9 +1,12 @@
 from django.contrib import admin
-from django.urls import path
+from django.urls import path, include
+from django.contrib.auth import views as auth_views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('cadastro/', preciso mostrar a página cadastro.html),  # ERRO 4: sintaxe inválida. Deve ser: include('portal.urls') ou views.cadastro
+    
+    # -------Cadastro------------
+    path('cadastro/', include('portal.urls'), name='cadastro'),
 ]
 
 
